@@ -5,7 +5,7 @@ import { Reveal } from "@/components/motion/Reveal";
 
 export function CommunityCta() {
   return (
-    <section className="relative overflow-hidden bg-ink py-section-gap text-white">
+    <section className="tex-ink relative overflow-hidden py-section-gap text-white">
       <GlowOrb className="top-0 left-1/2 -translate-x-1/2 opacity-40" size={560} />
 
       <Container className="relative">

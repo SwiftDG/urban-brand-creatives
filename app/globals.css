@@ -140,3 +140,20 @@ body {
     text-shadow: none;
   }
 }
+
+/* Printed textures. Supplied as flat scans, used as section grounds so the
+   dark and light bands have paper under them instead of a flat fill. Each
+   keeps its solid colour underneath, so the section still reads correctly
+   if the image has not arrived yet. */
+.tex-ink,
+.tex-green,
+.tex-clay,
+.tex-paper {
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+.tex-ink { background-color: var(--color-ink); background-image: url("/textures/ink-woven.webp"); }
+.tex-green { background-color: var(--color-moss-deep); background-image: url("/textures/green-halftone.webp"); }
+.tex-clay { background-color: var(--color-clay); background-image: url("/textures/clay-riso.webp"); }
+.tex-paper { background-color: var(--color-bone); background-image: url("/textures/paper-ivory.webp"); background-size: 520px; background-repeat: repeat; }

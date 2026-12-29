@@ -36,7 +36,7 @@ const values = [
 
 export function CoreValues() {
   return (
-    <section className="bg-black py-section-gap text-white">
+    <section className="tex-green py-section-gap text-white">
       <Container>
         <Reveal variant="headline">
           <p className="text-sm tracking-normal text-clay font-medium">

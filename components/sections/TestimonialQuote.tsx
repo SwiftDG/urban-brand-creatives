@@ -4,7 +4,7 @@ import { Reveal } from "@/components/motion/Reveal";
 
 export function TestimonialQuote() {
   return (
-    <section className="relative overflow-hidden bg-bone py-section-gap">
+    <section className="tex-paper relative overflow-hidden py-section-gap">
       <GlowOrb className="top-0 left-1/2 -translate-x-1/2 opacity-30" size={600} />
 
       <Container className="relative">
