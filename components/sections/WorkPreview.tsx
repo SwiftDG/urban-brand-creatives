@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { caseStudies } from "@/lib/data/caseStudies";
 import { Container } from "@/components/layout/Container";
@@ -31,10 +32,19 @@ export function WorkPreview() {
             <Reveal variant="media" className="lg:col-span-7">
               <Link href={`/work/${featured.slug}`} className="group block">
                 <div className="aspect-[4/3] lg:aspect-[16/11] w-full overflow-hidden bg-bone">
-                  <div className="h-full w-full bg-bone transition-transform duration-500 group-hover:scale-105" />
+                  <Image
+                    src={featured.heroImage.src}
+                    alt={featured.heroImage.alt}
+                    width={1600}
+                    height={900}
+                    priority
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    sizes="(max-width: 1024px) 92vw, 54vw"
+                  />
                 </div>
                 <p className="mt-5 text-xs tracking-normal text-stone">
-                  {featured.projectType} &middot; {featured.year}
+                  {featured.projectType} &middot; {featured.year} &middot;{" "}
+                  <span className="text-clay">Invented client</span>
                 </p>
                 <h3 className="mt-2 font-display text-3xl group-hover:text-clay transition-colors">
                   {featured.client}
@@ -51,11 +61,19 @@ export function WorkPreview() {
               <Reveal variant="media" key={study.slug} delay={index * 80}>
                 <Link href={`/work/${study.slug}`} className="group flex gap-5">
                   <div className="aspect-square w-28 shrink-0 overflow-hidden bg-bone sm:w-36">
-                    <div className="h-full w-full bg-bone transition-transform duration-500 group-hover:scale-105" />
+                    <Image
+                      src={study.heroImage.src}
+                      alt={study.heroImage.alt}
+                      width={1200}
+                      height={900}
+                      className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                      sizes="144px"
+                    />
                   </div>
                   <div>
                     <p className="text-xs tracking-normal text-stone">
-                      {study.projectType} &middot; {study.year}
+                      {study.projectType} &middot; {study.year} &middot;{" "}
+                      <span className="text-clay">Invented client</span>
                     </p>
                     <h3 className="mt-2 font-display text-xl group-hover:text-clay transition-colors">
                       {study.client}
