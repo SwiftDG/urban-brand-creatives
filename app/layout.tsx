@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { DM_Serif_Display, Inter, Cormorant_Garamond } from "next/font/google";
+import { ConceptNotice } from "@/components/layout/ConceptNotice";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import "./globals.css";
@@ -44,6 +45,7 @@ export default function RootLayout({
       <body
         className={`${dmSerifDisplay.variable} ${inter.variable} ${cormorantGaramond.variable} font-sans antialiased bg-off-white text-black`}
       >
+        <ConceptNotice />
         <Header />
         <main>{children}</main>
         <Footer />

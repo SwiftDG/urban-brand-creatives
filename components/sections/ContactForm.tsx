@@ -23,7 +23,7 @@ const initialFormState = {
 type Status = "idle" | "submitting" | "success" | "error";
 
 const inputClasses =
-  "w-full rounded-button border border-silver-light bg-white px-4 py-3 text-sm text-black placeholder:text-silver focus:border-orange-red focus:outline-none";
+  "w-full rounded-button border border-stone-light bg-white px-4 py-3 text-sm text-black placeholder:text-stone focus:border-clay focus:outline-none";
 
 export function ContactForm() {
   const [formValues, setFormValues] = useState(initialFormState);
@@ -56,7 +56,7 @@ export function ContactForm() {
 
   if (status === "success") {
     return (
-      <div className="rounded-card border border-silver-light bg-white p-10">
+      <div className="rounded-card border border-stone-light bg-white p-10">
         <h3 className="font-display text-2xl">Message sent.</h3>
         <p className="mt-3 text-sm text-black/70">
           Thanks for reaching out. Someone from our team will get back to you
@@ -70,7 +70,7 @@ export function ContactForm() {
     <form onSubmit={handleSubmit} className="space-y-6">
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="name" className="text-xs uppercase tracking-widest text-silver">
+          <label htmlFor="name" className="text-xs tracking-normal text-stone">
             Name
           </label>
           <input
@@ -84,7 +84,7 @@ export function ContactForm() {
           />
         </div>
         <div>
-          <label htmlFor="company" className="text-xs uppercase tracking-widest text-silver">
+          <label htmlFor="company" className="text-xs tracking-normal text-stone">
             Company
           </label>
           <input
@@ -101,7 +101,7 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="email" className="text-xs uppercase tracking-widest text-silver">
+          <label htmlFor="email" className="text-xs tracking-normal text-stone">
             Email
           </label>
           <input
@@ -115,8 +115,8 @@ export function ContactForm() {
           />
         </div>
         <div>
-          <label htmlFor="phone" className="text-xs uppercase tracking-widest text-silver">
-            Phone <span className="normal-case text-silver/70">(optional)</span>
+          <label htmlFor="phone" className="text-xs tracking-normal text-stone">
+            Phone <span className="normal-case text-stone/70">(optional)</span>
           </label>
           <input
             id="phone"
@@ -131,7 +131,7 @@ export function ContactForm() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
         <div>
-          <label htmlFor="country" className="text-xs uppercase tracking-widest text-silver">
+          <label htmlFor="country" className="text-xs tracking-normal text-stone">
             Country
           </label>
           <select
@@ -153,7 +153,7 @@ export function ContactForm() {
           </select>
         </div>
         <div>
-          <label htmlFor="need" className="text-xs uppercase tracking-widest text-silver">
+          <label htmlFor="need" className="text-xs tracking-normal text-stone">
             What do you need?
           </label>
           <select
@@ -177,7 +177,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="message" className="text-xs uppercase tracking-widest text-silver">
+        <label htmlFor="message" className="text-xs tracking-normal text-stone">
           Message
         </label>
         <textarea
@@ -192,7 +192,7 @@ export function ContactForm() {
       </div>
 
       <div>
-        <label htmlFor="hearAboutUs" className="text-xs uppercase tracking-widest text-silver">
+        <label htmlFor="hearAboutUs" className="text-xs tracking-normal text-stone">
           How did you hear about us?
         </label>
         <select
@@ -214,7 +214,7 @@ export function ContactForm() {
       </div>
 
       {status === "error" && (
-        <p className="text-sm text-orange-red">
+        <p className="text-sm text-clay">
           Something went wrong sending your message. Please try again.
         </p>
       )}
@@ -222,7 +222,7 @@ export function ContactForm() {
       <button
         type="submit"
         disabled={status === "submitting"}
-        className="inline-flex items-center justify-center rounded-button bg-orange-red px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-orange-red-dark disabled:opacity-60"
+        className="inline-flex items-center justify-center rounded-button bg-clay px-6 py-3 text-sm font-medium text-white transition-colors hover:bg-clay-dark disabled:opacity-60"
       >
         {status === "submitting" ? "Sending..." : "Send Message"}
       </button>

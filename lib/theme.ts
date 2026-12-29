@@ -1,16 +1,16 @@
 export const colors = {
   black: "#000000",
   white: "#FFFFFF",
-  silverBlack: "#121214",
-  purpleDeep: "#3B1F5E",
-  purpleMid: "#6B3FA0",
-  purpleDark: "#2A1245",
-  purpleWash: "#EDE6F7",
-  orangeRed: "#E8390E",
-  orangeRedDark: "#C82D08",
-  offWhite: "#F7F7F9",
-  silver: "#A0A0A8",
-  silverLight: "#D4D4DC",
+  ink: "#13171A",
+  mossDeep: "#1E3B33",
+  mossMid: "#366054",
+  mossDark: "#122821",
+  bone: "#EFEADF",
+  clay: "#B5502C",
+  clayDark: "#8E3C1F",
+  offWhite: "#FAF8F3",
+  stone: "#857F73",
+  stoneLight: "#D7D1C4",
 } as const;
 
 export const fonts = {

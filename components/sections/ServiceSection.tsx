@@ -10,7 +10,7 @@ interface ServiceSectionProps {
 
 export function ServiceSection({ service, index }: ServiceSectionProps) {
   const isEven = index % 2 === 0;
-  const bgClass = isEven ? "bg-black" : "bg-silver-black";
+  const bgClass = isEven ? "bg-black" : "bg-ink";
 
   return (
     <section id={service.slug} className={`${bgClass} py-section-gap text-white`}>
@@ -19,13 +19,13 @@ export function ServiceSection({ service, index }: ServiceSectionProps) {
           <Reveal
             className={`md:col-span-7 ${isEven ? "md:order-1" : "md:order-2"}`}
           >
-            <span className="font-display text-2xl text-orange-red">
+            <span className="font-display text-2xl text-clay">
               {String(index + 1).padStart(2, "0")}
             </span>
             <h2 className="mt-4 font-display text-3xl sm:text-4xl">
               {service.name}
             </h2>
-            <p className="mt-6 max-w-xl text-base text-silver-light">
+            <p className="mt-6 max-w-xl text-base text-stone-light">
               {service.description}
             </p>
           </Reveal>

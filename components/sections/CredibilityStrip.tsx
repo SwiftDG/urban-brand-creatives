@@ -9,7 +9,7 @@ const stats = [
 
 export function CredibilityStrip() {
   return (
-    <section className="bg-silver-black py-16 text-white">
+    <section className="bg-ink py-16 text-white">
       <Container>
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-10 text-center">
           {stats.map((stat) => (

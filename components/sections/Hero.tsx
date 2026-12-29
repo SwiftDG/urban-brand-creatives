@@ -6,7 +6,7 @@ import { Container } from "@/components/layout/Container";
 
 export function Hero() {
   return (
-    <section className="relative overflow-hidden bg-silver-black text-white">
+    <section className="relative overflow-hidden bg-ink text-white">
       <ParallaxLayer className="-top-32 -left-24" speed={0.12} size={520}>
         <GlowOrb size={520} />
       </ParallaxLayer>
@@ -21,13 +21,13 @@ export function Hero() {
 
       <Container className="relative py-32 md:py-40">
         <div className="max-w-3xl">
-          <p className="font-accent italic text-lg text-silver-light">
+          <p className="font-accent italic text-lg text-stone-light">
             Pan-African Brand Strategy
           </p>
           <h1 className="mt-6 font-display text-5xl sm:text-6xl md:text-7xl leading-[1.05]">
             Building brands Africa believes in.
           </h1>
-          <p className="mt-8 max-w-xl text-base sm:text-lg text-silver-light">
+          <p className="mt-8 max-w-xl text-base sm:text-lg text-stone-light">
             Urban Brand Creatives partners with ambitious companies and
             leaders across the continent to build brand strategy, identity,
             and communications that earn trust and drive growth.

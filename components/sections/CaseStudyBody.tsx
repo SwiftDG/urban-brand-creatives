@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { CaseStudy } from "@/lib/data/caseStudies";
 import { services } from "@/lib/data/services";
 import { Container } from "@/components/layout/Container";
@@ -31,37 +32,54 @@ export function CaseStudyBody({ study }: CaseStudyBodyProps) {
     <>
       <section className="py-section-gap">
         <Container>
+          <p className="mb-8 border-l-2 border-clay bg-bone px-4 py-3 text-sm text-moss-dark">
+            <span className="font-semibold">This case study is invented.</span>{" "}
+            {study.client} is not a real client, the work described here was
+            never carried out, and the figure below is made up. The page exists
+            to show how a case study would be laid out.
+          </p>
+
           <Reveal variant="media">
-            <div className="aspect-[16/9] w-full bg-purple-wash" />
+            <div className="aspect-[16/9] w-full overflow-hidden bg-bone">
+              <Image
+                src={study.heroImage.src}
+                alt={study.heroImage.alt}
+                width={1600}
+                height={900}
+                priority
+                className="h-full w-full object-cover"
+                sizes="(max-width: 1280px) 92vw, 1200px"
+              />
+            </div>
           </Reveal>
 
           <div className="mt-16 grid grid-cols-1 md:grid-cols-12 gap-12">
             <div className="md:col-span-4">
-              <p className="text-xs uppercase tracking-widest text-silver">
+              <p className="text-xs tracking-normal text-stone">
                 Client
               </p>
               <p className="mt-2 font-display text-xl">{study.client}</p>
 
-              <p className="mt-8 text-xs uppercase tracking-widest text-silver">
+              <p className="mt-8 text-xs tracking-normal text-stone">
                 Project Type
               </p>
               <p className="mt-2 text-base">{study.projectType}</p>
 
-              <p className="mt-8 text-xs uppercase tracking-widest text-silver">
+              <p className="mt-8 text-xs tracking-normal text-stone">
                 Year
               </p>
               <p className="mt-2 text-base">{study.year}</p>
 
               {relatedServices.length > 0 && (
                 <>
-                  <p className="mt-8 text-xs uppercase tracking-widest text-silver">
+                  <p className="mt-8 text-xs tracking-normal text-stone">
                     Services
                   </p>
                   <ul className="mt-3 flex flex-wrap gap-2">
                     {relatedServices.map((service) => (
                       <li
                         key={service.slug}
-                        className="rounded-button border border-silver-light px-3 py-1.5 text-xs text-black/70"
+                        className="rounded-button border border-stone-light px-3 py-1.5 text-xs text-black/70"
                       >
                         {service.name}
                       </li>
@@ -79,7 +97,7 @@ export function CaseStudyBody({ study }: CaseStudyBodyProps) {
                 <h2 className="font-display text-2xl sm:text-3xl">
                   The Challenge
                 </h2>
-                <p className="mt-4 font-accent italic text-2xl leading-snug text-purple-deep">
+                <p className="mt-4 font-accent italic text-2xl leading-snug text-moss-deep">
                   {hook}
                 </p>
                 {rest && (
@@ -107,11 +125,14 @@ export function CaseStudyBody({ study }: CaseStudyBodyProps) {
                 </h2>
                 <div className="mt-6 flex flex-col gap-6 sm:flex-row sm:items-start">
                   <div className="shrink-0 sm:w-40">
-                    <p className="font-display text-5xl text-orange-red">
+                    <p className="font-display text-5xl text-clay">
                       {study.keyResult.value}
                     </p>
-                    <p className="mt-1 text-xs uppercase tracking-widest text-silver">
+                    <p className="mt-1 text-xs tracking-normal text-stone">
                       {study.keyResult.label}
+                    </p>
+                    <p className="mt-2 text-xs font-medium text-clay">
+                      Invented figure
                     </p>
                   </div>
                   <p className="max-w-xl text-base text-black/70">
@@ -126,7 +147,16 @@ export function CaseStudyBody({ study }: CaseStudyBodyProps) {
             <div className="mt-16 grid grid-cols-1 sm:grid-cols-2 gap-6">
               {study.gallery.map((image, index) => (
                 <Reveal variant="media" key={image.src} delay={index * 80}>
-                  <div className="aspect-[4/3] w-full bg-purple-wash" />
+                  <div className="aspect-[4/3] w-full overflow-hidden bg-bone">
+                    <Image
+                      src={image.src}
+                      alt={image.alt}
+                      width={1200}
+                      height={900}
+                      className="h-full w-full object-cover"
+                      sizes="(max-width: 640px) 92vw, 46vw"
+                    />
+                  </div>
                 </Reveal>
               ))}
             </div>

@@ -14,21 +14,21 @@ export function ArticleBody({ post }: ArticleBodyProps) {
       <Container>
         <div className="mx-auto max-w-3xl">
           <Reveal variant="media">
-            <div className="aspect-[16/9] w-full bg-purple-wash" />
+            <div className="aspect-[16/9] w-full bg-bone" />
           </Reveal>
 
           <Reveal>
-            <p className="mt-10 text-xs uppercase tracking-widest text-silver">
+            <p className="mt-10 text-xs tracking-normal text-stone">
               {formatDate(post.publishDate)} &middot; {post.readTime}
             </p>
             <div className="mt-8 space-y-6 text-base text-black/70">
               <p>{post.body}</p>
             </div>
 
-            <div className="mt-16 border-t border-silver-light pt-8">
+            <div className="mt-16 border-t border-stone-light pt-8">
               <Link
                 href="/blog"
-                className="text-sm font-medium text-orange-red hover:text-orange-red-dark transition-colors"
+                className="text-sm font-medium text-clay hover:text-clay-dark transition-colors"
               >
                 &larr; Back to all articles
               </Link>

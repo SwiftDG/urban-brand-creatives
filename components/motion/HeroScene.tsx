@@ -68,7 +68,7 @@ export function HeroScene({ className = "inset-0" }: HeroSceneProps) {
       const outerGeometry = new IcosahedronGeometry(1.9, 1);
       const outerEdges = new EdgesGeometry(outerGeometry);
       const outerMaterial = new LineBasicMaterial({
-        color: hexToNumber(colors.purpleMid),
+        color: hexToNumber(colors.mossMid),
         transparent: true,
         opacity: 0.55,
       });
@@ -77,7 +77,7 @@ export function HeroScene({ className = "inset-0" }: HeroSceneProps) {
 
       const innerGeometry = new IcosahedronGeometry(0.9, 0);
       const innerMaterial = new MeshBasicMaterial({
-        color: hexToNumber(colors.orangeRed),
+        color: hexToNumber(colors.clay),
         wireframe: true,
         transparent: true,
         opacity: 0.4,

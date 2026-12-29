@@ -17,7 +17,7 @@ export function Header() {
   const pathname = usePathname();
 
   return (
-    <header className="sticky top-0 z-50 bg-off-white/90 backdrop-blur border-b border-silver-light">
+    <header className="sticky top-0 z-50 bg-off-white border-b border-stone-light">
       <Container className="flex items-center justify-between py-5">
         <Link href="/" className="font-display text-xl">
           Urban Brand Creatives
@@ -32,8 +32,8 @@ export function Header() {
                 href={link.href}
                 className={`text-sm font-medium transition-colors ${
                   isActive
-                    ? "text-orange-red"
-                    : "text-black hover:text-orange-red"
+                    ? "text-clay"
+                    : "text-black hover:text-clay"
                 }`}
               >
                 {link.label}

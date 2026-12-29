@@ -39,7 +39,7 @@ export function CoreValues() {
     <section className="bg-black py-section-gap text-white">
       <Container>
         <Reveal variant="headline">
-          <p className="text-sm uppercase tracking-widest text-orange-red font-medium">
+          <p className="text-sm tracking-normal text-clay font-medium">
             Our Values
           </p>
           <h2 className="mt-4 font-display text-4xl sm:text-5xl">
@@ -51,13 +51,13 @@ export function CoreValues() {
           {values.map((value, index) => (
             <Reveal key={value.title} delay={index * 60}>
               <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 sm:gap-8 py-8 items-baseline">
-                <span className="letter-glow sm:col-span-1 font-display text-4xl text-orange-red">
+                <span className="letter-glow sm:col-span-1 font-display text-4xl text-clay">
                   {value.letter}
                 </span>
                 <h3 className="sm:col-span-4 font-display text-2xl">
                   {value.title}
                 </h3>
-                <p className="sm:col-span-7 text-sm text-silver-light">
+                <p className="sm:col-span-7 text-sm text-stone-light">
                   {value.description}
                 </p>
               </div>
