@@ -19,7 +19,7 @@ export const blogPosts: BlogPost[] = [
     category: "Strategy",
     readTime: "6 min read",
     publishDate: "2026-06-12",
-    coverImage: "/images/blog/building-brands-for-the-next-africa.jpg",
+    coverImage: "/images/blog/building-brands-for-the-next-africa.webp",
   },
   {
     slug: "the-case-for-local-insight",
@@ -30,7 +30,7 @@ export const blogPosts: BlogPost[] = [
     category: "Research",
     readTime: "5 min read",
     publishDate: "2026-05-28",
-    coverImage: "/images/blog/the-case-for-local-insight.jpg",
+    coverImage: "/images/blog/the-case-for-local-insight.webp",
   },
   {
     slug: "executive-visibility-in-a-noisy-market",
@@ -41,6 +41,6 @@ export const blogPosts: BlogPost[] = [
     category: "Personal Branding",
     readTime: "4 min read",
     publishDate: "2026-05-09",
-    coverImage: "/images/blog/executive-visibility-in-a-noisy-market.jpg",
+    coverImage: "/images/blog/executive-visibility-in-a-noisy-market.webp",
   },
 ];

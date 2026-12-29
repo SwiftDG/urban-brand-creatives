@@ -5,14 +5,14 @@ type Variant = "primary" | "secondary" | "ghost";
 
 const variantClasses: Record<Variant, string> = {
   primary:
-    "bg-orange-red text-white hover:bg-orange-red-dark active:bg-orange-red-dark",
+    "bg-clay text-white hover:bg-clay-dark active:bg-clay-dark",
   secondary:
-    "bg-transparent text-black border border-black hover:border-orange-red hover:text-orange-red",
-  ghost: "bg-transparent text-white border border-white/40 hover:border-orange-red hover:text-orange-red",
+    "bg-transparent text-black border border-black hover:border-clay hover:text-clay",
+  ghost: "bg-transparent text-white border border-white/40 hover:border-clay hover:text-clay",
 };
 
 const baseClasses =
-  "inline-flex items-center justify-center rounded-button px-6 py-3 text-sm font-medium tracking-wide transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-orange-red focus-visible:outline-offset-2";
+  "inline-flex items-center justify-center rounded-button px-6 py-3 text-sm font-medium tracking-wide transition-colors duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-clay focus-visible:outline-offset-2";
 
 interface ButtonAsButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   href?: undefined;

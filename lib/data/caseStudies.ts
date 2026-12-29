@@ -38,16 +38,16 @@ export const caseStudies: CaseStudy[] = [
       "The rebrand launched alongside Kente's Series B raise, contributing to a reported 40% increase in brand recall across surveyed markets and a smoother rollout across new country launches.",
     keyResult: { value: "40%", label: "increase in brand recall" },
     heroImage: {
-      src: "/images/case-studies/kente-financial-hero.jpg",
+      src: "/images/case-studies/kente-financial-hero.webp",
       alt: "Kente Financial rebrand hero visual",
     },
     gallery: [
       {
-        src: "/images/case-studies/kente-financial-01.jpg",
+        src: "/images/case-studies/kente-financial-01.webp",
         alt: "Kente Financial brand identity system",
       },
       {
-        src: "/images/case-studies/kente-financial-02.jpg",
+        src: "/images/case-studies/kente-financial-02.webp",
         alt: "Kente Financial branch signage",
       },
     ],
@@ -68,12 +68,12 @@ export const caseStudies: CaseStudy[] = [
       "The launch activations reached over 50,000 consumers directly and helped secure listings in three major retail chains within the first two quarters.",
     keyResult: { value: "50K+", label: "consumers reached at launch" },
     heroImage: {
-      src: "/images/case-studies/savannah-foods-hero.jpg",
+      src: "/images/case-studies/savannah-foods-hero.webp",
       alt: "Savannah Foods launch campaign hero visual",
     },
     gallery: [
       {
-        src: "/images/case-studies/savannah-foods-01.jpg",
+        src: "/images/case-studies/savannah-foods-01.webp",
         alt: "Savannah Foods retail activation",
       },
     ],
@@ -94,12 +94,12 @@ export const caseStudies: CaseStudy[] = [
       "Coverage across six major business publications and a sustained increase in inbound speaking and partnership inquiries in the following six months.",
     keyResult: { value: "6", label: "major publications" },
     heroImage: {
-      src: "/images/case-studies/amara-okafor-hero.jpg",
+      src: "/images/case-studies/amara-okafor-hero.webp",
       alt: "Amara Okafor executive branding hero visual",
     },
     gallery: [
       {
-        src: "/images/case-studies/amara-okafor-01.jpg",
+        src: "/images/case-studies/amara-okafor-01.webp",
         alt: "Amara Okafor media feature",
       },
     ],

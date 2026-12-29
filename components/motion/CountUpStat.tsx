@@ -55,7 +55,7 @@ export function CountUpStat({
         {displayValue}
         {suffix}
       </p>
-      <p className="mt-2 text-sm uppercase tracking-widest text-silver-light">
+      <p className="mt-2 text-sm tracking-normal text-stone-light">
         {label}
       </p>
     </div>

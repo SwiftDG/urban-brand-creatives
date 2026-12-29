@@ -17,14 +17,14 @@ export function DeliverableTags({
 
   return (
     <div ref={ref} className={`reveal ${isVisible ? "is-visible" : ""}`}>
-      <p className="text-xs uppercase tracking-widest text-silver">
+      <p className="text-xs tracking-normal text-stone">
         Deliverables
       </p>
       <ul className="mt-4 flex flex-wrap gap-3">
         {deliverables.map((deliverable, index) => (
           <li
             key={deliverable}
-            className={`reveal rounded-button border border-white/20 px-4 py-2 text-sm text-silver-light ${
+            className={`reveal rounded-button border border-white/20 px-4 py-2 text-sm text-stone-light ${
               isVisible ? "is-visible" : ""
             }`}
             style={{

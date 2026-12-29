@@ -35,7 +35,7 @@ export function FaqAccordion() {
       <Container>
         <Reveal variant="headline">
           <div className="max-w-2xl">
-            <p className="text-sm uppercase tracking-widest text-orange-red font-medium">
+            <p className="text-sm tracking-normal text-clay font-medium">
               Questions
             </p>
             <h2 className="mt-4 font-display text-4xl sm:text-5xl">
@@ -44,7 +44,7 @@ export function FaqAccordion() {
           </div>
         </Reveal>
 
-        <div className="mt-12 divide-y divide-silver-light border-t border-b border-silver-light">
+        <div className="mt-12 divide-y divide-stone-light border-t border-b border-stone-light">
           {faqs.map((faq, index) => {
             const isOpen = openIndex === index;
             return (
@@ -55,11 +55,11 @@ export function FaqAccordion() {
                   aria-expanded={isOpen}
                   className="group flex w-full items-center justify-between gap-6 py-6 text-left"
                 >
-                  <span className="font-display text-xl sm:text-2xl transition-colors group-hover:text-orange-red">
+                  <span className="font-display text-xl sm:text-2xl transition-colors group-hover:text-clay">
                     {faq.question}
                   </span>
                   <span
-                    className={`shrink-0 text-2xl text-orange-red transition-transform ${
+                    className={`shrink-0 text-2xl text-clay transition-transform ${
                       isOpen ? "rotate-45" : ""
                     }`}
                     aria-hidden="true"

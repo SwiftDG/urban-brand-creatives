@@ -13,7 +13,7 @@ interface PageHeroProps {
 
 export function PageHero({ eyebrow, title, description, children }: PageHeroProps) {
   return (
-    <section className="relative overflow-hidden bg-silver-black text-white">
+    <section className="relative overflow-hidden bg-ink text-white">
       <ParallaxLayer className="-top-24 -left-24" speed={0.12} size={420}>
         <GlowOrb size={420} />
       </ParallaxLayer>
@@ -28,12 +28,12 @@ export function PageHero({ eyebrow, title, description, children }: PageHeroProp
 
       <Container className="relative py-24 md:py-32">
         <div className="max-w-3xl">
-          <p className="font-accent italic text-lg text-silver-light">{eyebrow}</p>
+          <p className="font-accent italic text-lg text-stone-light">{eyebrow}</p>
           <h1 className="mt-6 font-display text-4xl sm:text-5xl md:text-6xl leading-[1.08]">
             {title}
           </h1>
           {description && (
-            <p className="mt-8 max-w-xl text-base sm:text-lg text-silver-light">
+            <p className="mt-8 max-w-xl text-base sm:text-lg text-stone-light">
               {description}
             </p>
           )}

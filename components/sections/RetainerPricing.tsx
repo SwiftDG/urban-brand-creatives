@@ -15,7 +15,7 @@ export function RetainerPricing() {
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
           <Reveal variant="headline" className="md:col-span-6">
-            <p className="text-sm uppercase tracking-widest text-orange-red font-medium">
+            <p className="text-sm tracking-normal text-clay font-medium">
               How We Price
             </p>
             <h2 className="mt-4 font-display text-4xl sm:text-5xl">
@@ -31,8 +31,8 @@ export function RetainerPricing() {
           </Reveal>
 
           <Reveal className="md:col-span-6" delay={100}>
-            <div className="rounded-card border border-silver-light bg-white p-10">
-              <p className="text-xs uppercase tracking-widest text-silver">
+            <div className="rounded-card border border-stone-light bg-white p-10">
+              <p className="text-xs tracking-normal text-stone">
                 Starting At
               </p>
               <p className="mt-3 font-display text-5xl">
@@ -46,7 +46,7 @@ export function RetainerPricing() {
               <ul className="mt-8 space-y-3">
                 {included.map((item) => (
                   <li key={item} className="flex items-start gap-3 text-sm text-black/70">
-                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-orange-red" />
+                    <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-clay" />
                     {item}
                   </li>
                 ))}

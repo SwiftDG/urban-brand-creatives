@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import { useMemo, useState } from "react";
 import Link from "next/link";
 import type { CaseStudy } from "@/lib/data/caseStudies";
@@ -33,8 +35,8 @@ export function WorkGrid({ caseStudies }: WorkGridProps) {
               onClick={() => setActiveFilter(type)}
               className={`rounded-button border px-4 py-2 text-sm font-medium transition-colors ${
                 isActive
-                  ? "border-orange-red bg-orange-red text-white"
-                  : "border-silver-light text-black hover:border-orange-red hover:text-orange-red"
+                  ? "border-clay bg-clay text-white"
+                  : "border-stone-light text-black hover:border-clay hover:text-clay"
               }`}
             >
               {type}
@@ -47,13 +49,21 @@ export function WorkGrid({ caseStudies }: WorkGridProps) {
         {filteredStudies.map((study, index) => (
           <Reveal variant="media" key={study.slug} delay={index * 60}>
             <Link href={`/work/${study.slug}`} className="group block">
-              <div className="aspect-[4/3] w-full overflow-hidden bg-purple-wash">
-                <div className="h-full w-full bg-purple-wash transition-transform duration-500 group-hover:scale-105" />
+              <div className="aspect-[4/3] w-full overflow-hidden bg-bone">
+                <Image
+                  src={study.heroImage.src}
+                  alt={study.heroImage.alt}
+                  width={1200}
+                  height={900}
+                  className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                  sizes="(max-width: 768px) 92vw, (max-width: 1024px) 46vw, 31vw"
+                />
               </div>
-              <p className="mt-5 text-xs uppercase tracking-widest text-silver">
-                {study.projectType} &middot; {study.year}
+              <p className="mt-5 text-xs tracking-normal text-stone">
+                {study.projectType} &middot; {study.year} &middot;{" "}
+                <span className="text-clay">Invented client</span>
               </p>
-              <h3 className="mt-2 font-display text-2xl group-hover:text-orange-red transition-colors">
+              <h3 className="mt-2 font-display text-2xl group-hover:text-clay transition-colors">
                 {study.client}
               </h3>
               <p className="mt-2 text-sm text-black/70">{study.summary}</p>

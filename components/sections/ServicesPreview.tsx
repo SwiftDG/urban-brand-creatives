@@ -9,7 +9,7 @@ export function ServicesPreview() {
       <Container>
         <Reveal variant="headline">
           <div className="max-w-2xl">
-            <p className="text-sm uppercase tracking-widest text-orange-red font-medium">
+            <p className="text-sm tracking-normal text-clay font-medium">
               What We Do
             </p>
             <h2 className="mt-4 font-display text-4xl sm:text-5xl">
@@ -29,11 +29,11 @@ export function ServicesPreview() {
               >
                 <Link
                   href="/services"
-                  className={`group block h-full rounded-card border border-silver-light bg-white transition-colors hover:border-orange-red ${
+                  className={`group block h-full rounded-card border border-stone-light bg-white transition-colors hover:border-clay ${
                     isFeatured ? "p-10" : "p-8"
                   }`}
                 >
-                  <span className="text-xs font-medium text-silver">
+                  <span className="text-xs font-medium text-stone">
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <h3
@@ -50,7 +50,7 @@ export function ServicesPreview() {
                   >
                     {service.description}
                   </p>
-                  <span className="mt-6 inline-block text-sm font-medium text-orange-red opacity-0 transition-opacity group-hover:opacity-100">
+                  <span className="mt-6 inline-block text-sm font-medium text-clay opacity-0 transition-opacity group-hover:opacity-100">
                     Learn more &rarr;
                   </span>
                 </Link>
