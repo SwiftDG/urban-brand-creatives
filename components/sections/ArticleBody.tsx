@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import type { BlogPost } from "@/lib/data/blogPosts";
 import { formatDate } from "@/lib/formatDate";
@@ -14,7 +15,17 @@ export function ArticleBody({ post }: ArticleBodyProps) {
       <Container>
         <div className="mx-auto max-w-3xl">
           <Reveal variant="media">
-            <div className="aspect-[16/9] w-full bg-bone" />
+            <div className="aspect-[16/9] w-full overflow-hidden bg-bone">
+              <Image
+                src="/images/about/studio-collage-wide.webp"
+                alt=""
+                width={1440}
+                height={810}
+                priority
+                className="h-full w-full object-cover"
+                sizes="(max-width: 768px) 92vw, 768px"
+              />
+            </div>
           </Reveal>
 
           <Reveal>

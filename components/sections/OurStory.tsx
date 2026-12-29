@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { Container } from "@/components/layout/Container";
 import { Reveal } from "@/components/motion/Reveal";
 
@@ -7,7 +8,16 @@ export function OurStory() {
       <Container>
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 items-start">
           <Reveal variant="media" className="md:col-span-5">
-            <div className="aspect-[4/5] w-full bg-bone" />
+            <div className="aspect-[4/5] w-full overflow-hidden bg-bone">
+              <Image
+                src="/images/about/studio-collage.webp"
+                alt="Printed colour swatches and folded paper samples in terracotta and forest green, laid out on a bone coloured surface"
+                width={880}
+                height={1100}
+                className="h-full w-full object-cover"
+                sizes="(max-width: 768px) 92vw, 38vw"
+              />
+            </div>
           </Reveal>
 
           <Reveal variant="headline" className="md:col-span-7" delay={80}>

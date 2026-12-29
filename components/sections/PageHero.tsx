@@ -13,7 +13,7 @@ interface PageHeroProps {
 
 export function PageHero({ eyebrow, title, description, children }: PageHeroProps) {
   return (
-    <section className="relative overflow-hidden bg-ink text-white">
+    <section className="tex-ink relative overflow-hidden bg-ink text-white">
       <ParallaxLayer className="-top-24 -left-24" speed={0.12} size={420}>
         <GlowOrb size={420} />
       </ParallaxLayer>

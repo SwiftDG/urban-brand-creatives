@@ -32,7 +32,27 @@ export const metadata: Metadata = {
     template: "%s | Urban Brand Creatives",
   },
   description:
-    "Urban Brand Creatives is a Pan-African brand strategy agency based in Lagos, working with founders and executives building brands that hold up across markets.",
+    "A portfolio concept for a Pan-African brand strategy agency. The clients, quotes, figures and team members shown are invented.",
+  metadataBase: new URL("https://urban-brand-creatives.vercel.app"),
+  openGraph: {
+    type: "website",
+    siteName: "Urban Brand Creatives",
+    url: "https://urban-brand-creatives.vercel.app/",
+    title: "Urban Brand Creatives",
+    description:
+      "A portfolio concept for a Pan-African brand strategy agency. The clients, quotes, figures and team members shown are invented.",
+    images: [
+      {
+        url: "/og-urban-brand.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Dark forest green printed texture with a band of burnt terracotta across the lower third",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+  },
 };
 
 export default function RootLayout({
