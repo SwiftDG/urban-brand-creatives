@@ -15,6 +15,12 @@ export function TeamGrid() {
             <h2 className="mt-4 font-display text-4xl sm:text-5xl">
               The people behind the work.
             </h2>
+            <p className="mt-5 text-sm text-black/70">
+              These four people do not work here and there is no agency for
+              them to work at. The names and biographies are placeholders, and
+              the portraits are stock photographs of people with no connection
+              to this site.
+            </p>
           </div>
         </Reveal>
 
@@ -24,7 +30,7 @@ export function TeamGrid() {
               <div className="aspect-[4/5] w-full overflow-hidden bg-bone">
                 <Image
                   src={member.photo}
-                  alt=""
+                  alt={`Stock portrait standing in for ${member.title}`}
                   width={800}
                   height={1000}
                   className="h-full w-full object-cover"

@@ -59,8 +59,13 @@ All images are real, free-licence photographs from Pexels, cropped and encoded
 as WebP at the sizes the layout uses, and served through the Next.js Image
 component.
 
-They are workspace and subject photography rather than portraits. The Pexels
-licence does not allow using an identifiable person in a way that implies they
-endorse a product or service, and putting a stock face under "Founder and Chief
-Strategist, Urban Brand Creatives" would do exactly that. The team cards
-therefore show people working, without identifiable faces.
+The team cards use real studio portraits. Because the sitewide notice and the
+team section both state plainly that these people do not work here and that the
+agency does not exist, no viewer is led to think the person pictured endorses
+anything. Each portrait also has alt text saying it is a stock photograph
+standing in for the role.
+
+Check every photograph for incidental third-party material before adding it.
+An earlier version of this page used a Pexels shot of someone drawing at a
+tablet, and the artwork on the tablet screen was a recognisable cartoon
+character. It was replaced.
